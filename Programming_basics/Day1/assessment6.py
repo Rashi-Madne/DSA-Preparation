@@ -1,3 +1,15 @@
+'''Problem Statement:
+
+Write a Python program that accepts n integers from the user and finds the second-largest distinct number among them.
+
+Requirements:
+1. Ask the user how many numbers they want to enter.
+2. Accept all n integers and store them in a list.
+3. Find the largest and second-largest distinct numbers.
+4. Do not use sort(), sorted(), max(), or set().
+5. Handle duplicate numbers correctly.
+6. If no second-largest distinct number exists, display an appropriate message.'''
+
 numbers=int(input("How many numbers are there in all ? : "))
 n=[]
 
@@ -20,6 +32,6 @@ for num in n:
         if second_largest is None or num>second_largest:
             second_largest=num
 
-print(largest)
-print(second_largest)
+print("largest num is : ",largest)
+print("second_largest num is :",second_largest)
         
