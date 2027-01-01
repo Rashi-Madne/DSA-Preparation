@@ -31,7 +31,7 @@ def even_or_odd(num):
     if num%2==0:
         return "Even"
     else:
-        return "False"
+        return "Odd"
 print(even_or_odd(5))
 
 print()
@@ -49,12 +49,11 @@ def mul(a,b):
 def div(a,b):
     if b==0:
         return("Cannot divide by zero")
-    return a%b
+    return a/b
 
 def run_cal():
     x=3
     y=4
-    print
     print(f"The numbers are {x} and {y}")
     print(f"Addition = {add(x,y)}")
     print(f"Subtraction = {sub(x,y)}")
